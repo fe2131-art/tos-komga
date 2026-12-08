@@ -1,0 +1,55 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Komga image, latest versioned release 1.30.3
+    # (Ubuntu + Java; the whole media server is one container).
+    image: gotson/komga:1.30.3
+    container_name: __APP_ID__
+    hostname: komga
+    restart: unless-stopped
+    # Upstream's documented user (official Docker example):
+    # files in the TOS data folder stay owned by the NAS
+    # admin user (same choice as vikunja and copyparty).
+    user: "1000:1000"
+    volumes:
+      # Official layout: /config holds the embedded SQLite
+      # databases, search index and logs; /data holds the
+      # books. Both are subfolders of the one TOS data
+      # folder (config/ and data/). Put comics, manga and
+      # eBooks in the data/ subfolder and add a library
+      # pointing at /data in the web interface. Back the
+      # whole folder up with the rest of the NAS data.
+      - /Volume1/DockerAppData/__APP_ID__/data/config:/config
+      - /Volume1/DockerAppData/__APP_ID__/data/data:/data
+    # Web interface and APIs only (port 25600 inside the
+    # container).
+    ports:
+      - "18126:25600"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No command: override — the image Entrypoint (java -jar
+    # application.jar) boots the server as-is.
+    # No credentials are packaged and no account is
+    # pre-created: on first use the web interface asks the
+    # first user to claim the server and create the
+    # administrator account there (embedded SQLite, so no
+    # external database is needed). Until the server is
+    # claimed, anyone who can reach the port could claim it
+    # first, so claim it promptly and keep it on a trusted
+    # LAN; the .lang says so in all 26 languages.
+    healthcheck:
+      # The image ships curl (verified live); the probe is a
+      # curl GET of the unauthenticated claim-status
+      # endpoint, which answers 200 whether or not the
+      # server is claimed (the drawio/duplicati pattern).
+      test: ["CMD", "curl", "--noproxy", "*", "-fsS", "-o", "/dev/null", "http://127.0.0.1:25600/api/v1/claim"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 90s
+
+x-app-meta:
+  web:
+    port: 18126
+    protocol: http

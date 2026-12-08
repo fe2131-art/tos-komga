@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Komga TOS 7 Docker application.
+# File name MUST be: komga.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga 是一款为 TerraMaster NAS 打造的开源漫画、漫画书（manga）、杂志与电子书媒体服务器：在 Web 界面中浏览和阅读您的藏书。基于 Komga 官方 Docker 镜像打包（MIT 许可证），内置 SQLite，单个容器即是完整安装。未预创建任何账户，也没有默认密码：首次使用时在 Web 界面认领服务器并在那里创建管理员账户。在认领之前，任何能访问该端口的人都可能先认领，因此请尽快认领并仅在可信的局域网中使用。将书籍放入 TOS 数据文件夹的 data 子文件夹，并在 Web 界面中添加指向 /data 的资料库。数据保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。"
+
+[zh-hk]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga 是一款為 TerraMaster NAS 打造的開源漫畫、漫畫書（manga）、雜誌與電子書媒體伺服器：在 Web 介面中瀏覽和閱讀您的藏書。基於 Komga 官方 Docker 映像打包（MIT 授權），內置 SQLite，單個容器即是完整安裝。未預先建立任何帳戶，也沒有預設密碼：首次使用時在 Web 介面認領伺服器並在那裡建立管理員帳戶。在認領之前，任何能存取該連接埠的人都可能先認領，因此請盡快認領並僅在可信的區域網路中使用。將書籍放入 TOS 資料資料夾的 data 子資料夾，並在 Web 介面中新增指向 /data 的資料庫。資料保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。"
+
+[en-us]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga is an open-source media server for your comics, manga, magazines and eBooks on your TerraMaster NAS: browse and read your collection in the web interface. Packaged from the official Komga Docker image (MIT license) with embedded SQLite, so a single container is a complete installation. No account is pre-created and there is no default password: on first use, claim the server in the web interface and create your administrator account there. Until the server is claimed, anyone who can reach the port could claim it first, so claim it promptly and keep it on a trusted LAN. Put your books in the data subfolder of the TOS data folder and add a library pointing at /data in the web interface. Data is stored in the TOS data folder; back it up with the rest of your NAS data."
+
+[ko-kr]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga는 TerraMaster NAS를 위한 오픈소스 만화, 망가, 잡지, 전자책 미디어 서버입니다. 웹 인터페이스에서 컬렉션을 탐색하고 읽을 수 있습니다. 공식 Komga Docker 이미지(MIT 라이선스)를 기반으로 패키징되었으며 SQLite가 내장되어 단일 컨테이너로 완전한 설치가 됩니다. 미리 생성된 계정은 없으며 기본 비밀번호도 없습니다. 처음 사용할 때 웹 인터페이스에서 서버를 클레임하고 관리자 계정을 만드세요. 클레임하기 전에는 포트에 접근할 수 있는 누구나 먼저 클레임할 수 있으므로 신속히 클레임하고 신뢰할 수 있는 LAN에서만 사용하세요. 책은 TOS 데이터 폴더의 data 하위 폴더에 넣고 웹 인터페이스에서 /data를 가리키는 라이브러리를 추가하세요. 데이터는 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하세요."
+
+[ja-jp]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga は TerraMaster NAS 向けのオープンソースのコミック、マンガ、雑誌、電子書籍メディアサーバーです。Web 画面でコレクションを閲覧し、読むことができます。公式 Komga Docker イメージ（MIT ライセンス）を基にパッケージ化し、SQLite を内蔵するため単一コンテナで完結します。アカウントは事前に作成されておらず、デフォルトパスワードもありません。初回利用時に Web 画面でサーバーを claim し、管理者アカウントを作成してください。claim するまでは、ポートに到達できる誰もが先に claim できてしまうため、速やかに claim し、信頼できる LAN 内でのみ使用してください。本は TOS データフォルダの data サブフォルダに入れ、Web 画面で /data を指すライブラリを追加してください。データは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。"
+
+[de-de]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga ist ein quelloffener Medienserver für Ihre Comics, Manga, Zeitschriften und E-Books auf Ihrem TerraMaster NAS: Durchsuchen und lesen Sie Ihre Sammlung in der Weboberfläche. Paketiert aus dem offiziellen Komga-Docker-Image (MIT-Lizenz) mit eingebettetem SQLite, sodass ein einziger Container eine vollständige Installation ist. Es ist kein Konto vorkonfiguriert und es gibt kein Standardpasswort: Beanspruchen Sie den Server bei der ersten Verwendung in der Weboberfläche und erstellen Sie dort Ihr Administratorkonto. Bis der Server beansprucht ist, könnte jeder mit Zugriff auf den Port ihn zuerst beanspruchen; beanspruchen Sie ihn daher umgehend und nutzen Sie ihn nur in einem vertrauenswürdigen LAN. Legen Sie Ihre Bücher in den data-Unterordner des TOS-Datenordners und fügen Sie in der Weboberfläche eine Bibliothek hinzu, die auf /data zeigt. Daten liegen im TOS-Datenordner; sichern Sie ihn mit den übrigen NAS-Daten."
+
+[fr-fr]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga est un serveur multimédia open source pour vos bandes dessinées, mangas, magazines et livres numériques sur votre NAS TerraMaster : parcourez et lisez votre collection dans l'interface web. Empaqueté à partir de l'image Docker officielle de Komga (licence MIT) avec SQLite intégré, un seul conteneur constitue donc une installation complète. Aucun compte n'est pré-créé et il n'y a pas de mot de passe par défaut : lors de la première utilisation, revendiquez le serveur dans l'interface web et créez-y votre compte administrateur. Tant que le serveur n'est pas revendiqué, toute personne pouvant atteindre le port pourrait le revendiquer en premier ; revendiquez-le donc rapidement et gardez-le sur un réseau local de confiance. Placez vos livres dans le sous-dossier data du dossier de données TOS et ajoutez une bibliothèque pointant vers /data dans l'interface web. Les données sont stockées dans le dossier de données TOS ; sauvegardez-le avec le reste de vos données NAS."
+
+[it-it]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga è un server multimediale open source per i tuoi fumetti, manga, riviste ed eBook sul tuo NAS TerraMaster: sfoglia e leggi la tua collezione nell'interfaccia web. Pacchettizzato dall'immagine Docker ufficiale di Komga (licenza MIT) con SQLite integrato, quindi un singolo contenitore è un'installazione completa. Nessun account è pre-creato e non esiste una password predefinita: al primo utilizzo rivendica il server nell'interfaccia web e crea lì il tuo account amministratore. Finché il server non viene rivendicato, chiunque possa raggiungere la porta potrebbe rivendicarlo per primo; rivendicalo quindi subito e tienilo su una LAN fidata. Metti i tuoi libri nella sottocartella data della cartella dati TOS e aggiungi una libreria che punta a /data nell'interfaccia web. I dati sono salvati nella cartella dati TOS; eseguine il backup con il resto dei dati del NAS."
+
+[es-es]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga es un servidor multimedia de código abierto para tus cómics, manga, revistas y libros electrónicos en tu NAS TerraMaster: explora y lee tu colección en la interfaz web. Empaquetado desde la imagen Docker oficial de Komga (licencia MIT) con SQLite integrado, por lo que un solo contenedor es una instalación completa. No hay ninguna cuenta precreada ni contraseña predeterminada: en el primer uso reclama el servidor en la interfaz web y crea allí tu cuenta de administrador. Hasta que el servidor sea reclamado, cualquiera que pueda llegar al puerto podría reclamarlo primero; reclámalo cuanto antes y mantenlo en una LAN de confianza. Pon tus libros en la subcarpeta data de la carpeta de datos de TOS y añade una biblioteca que apunte a /data en la interfaz web. Los datos se guardan en la carpeta de datos de TOS; haz copia de seguridad junto con el resto de datos del NAS."
+
+[hu-hu]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "A Komga egy nyílt forráskódú médiaszerver a képregényeihez, mangáihoz, magazinjaihoz és e-könyveihez a TerraMaster NAS-án: böngéssze és olvassa gyűjteményét a webes felületen. A hivatalos Komga Docker-képből csomagolva (MIT-licenc), beágyazott SQLite-tal, így egyetlen konténer teljes telepítést ad. Nincs előre létrehozott fiók és nincs alapértelmezett jelszó: első használatkor igényelje a szervert a webes felületen, és ott hozza létre rendszergazdai fiókját. Amíg a szervert nem igénylik, bárki, aki eléri a portot, elsőként igényelheti; ezért igényelje mielőbb, és csak megbízható LAN-on használja. Tegye könyveit a TOS adatkönyvtár data alkönyvtárába, és adjon hozzá egy /data-ra mutató könyvtárat a webes felületen. Az adatok a TOS adatkönyvtárban tárolódnak; mentse őket a NAS többi adatával együtt."
+
+[pl-pl]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga to otwarty serwer multimediów dla Twoich komiksów, mangi, czasopism i e-booków na NAS TerraMaster: przeglądaj i czytaj swoją kolekcję w interfejsie webowym. Spakowano z oficjalnego obrazu Docker Komga (licencja MIT) z wbudowanym SQLite, więc jeden kontener to kompletna instalacja. Nie ma wstępnie utworzonego konta ani domyślnego hasła: przy pierwszym użyciu przejmij serwer w interfejsie webowym i utwórz tam konto administratora. Dopóki serwer nie zostanie przejęty, każdy, kto może dotrzeć do portu, mógłby przejąć go jako pierwszy; przejmij go więc niezwłocznie i trzymaj tylko w zaufanej sieci LAN. Umieść książki w podfolderze data folderu danych TOS i dodaj bibliotekę wskazującą na /data w interfejsie webowym. Dane są przechowywane w folderze danych TOS; twórz kopię zapasową wraz z pozostałymi danymi NAS."
+
+[tr-tr]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga, TerraMaster NAS'ınızdaki çizgi romanlarınız, mangalarınız, dergileriniz ve e-kitaplarınız için açık kaynaklı bir medya sunucusudur: koleksiyonunuza web arayüzünde göz atın ve okuyun. Gömülü SQLite ile resmi Komga Docker imajından (MIT lisansı) paketlenmiştir, böylece tek bir kapsayıcı eksiksiz bir kurulumdur. Önceden oluşturulmuş hesap yoktur ve varsayılan parola yoktur: ilk kullanımda sunucuyu web arayüzünde sahiplenin ve yönetici hesabınızı orada oluşturun. Sunucu sahiplenilene kadar porta erişebilen herkes önce sahiplenebilir; bu yüzden hemen sahiplenin ve yalnızca güvenilir bir LAN'da kullanın. Kitaplarınızı TOS veri klasörünün data alt klasörüne koyun ve web arayüzünde /data'yı gösteren bir kitaplık ekleyin. Veriler TOS veri klasöründe saklanır; NAS verilerinizin geri kalanıyla birlikte yedekleyin."
+
+[ru-ru]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga — открытый медиасервер для ваших комиксов, манги, журналов и электронных книг на NAS TerraMaster: просматривайте и читайте свою коллекцию в веб-интерфейсе. Упаковано из официального образа Docker Komga (лицензия MIT) со встроенным SQLite, поэтому один контейнер — это полная установка. Предварительно созданной учётной записи нет, пароля по умолчанию нет: при первом использовании заявите права на сервер в веб-интерфейсе и создайте там учётную запись администратора. Пока сервер не заявлен, любой, кто может достичь порта, мог бы заявить его первым; поэтому заявите его незамедлительно и используйте только в доверенной локальной сети. Поместите книги в подпапку data папки данных TOS и добавьте библиотеку, указывающую на /data, в веб-интерфейсе. Данные хранятся в папке данных TOS; делайте её резервную копию вместе с остальными данными NAS."
+
+[pt-pt]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "O Komga é um servidor multimédia de código aberto para as suas bandas desenhadas, manga, revistas e eBooks no seu NAS TerraMaster: navegue e leia a sua coleção na interface web. Empacotado a partir da imagem Docker oficial do Komga (licença MIT) com SQLite incorporado, pelo que um único contentor é uma instalação completa. Não há nenhuma conta pré-criada nem palavra-passe predefinida: na primeira utilização, reivindique o servidor na interface web e crie aí a sua conta de administrador. Até o servidor ser reivindicado, qualquer pessoa que consiga alcançar a porta poderia reivindicá-lo primeiro; reivindique-o prontamente e mantenha-o numa LAN de confiança. Coloque os seus livros na subpasta data da pasta de dados TOS e adicione uma biblioteca a apontar para /data na interface web. Os dados são guardados na pasta de dados TOS; faça cópia de segurança juntamente com o resto dos dados do NAS."
+
+[cs-cz]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga je open source mediální server pro vaše komiksy, mangu, časopisy a e-knihy na vašem NAS TerraMaster: prohlížejte a čtěte svou sbírku ve webovém rozhraní. Zabaleno z oficiálního Docker obrazu Komga (licence MIT) s vestavěným SQLite, takže jeden kontejner je kompletní instalace. Není předvytvořen žádný účet a neexistuje výchozí heslo: při prvním použití si server nárokujte ve webovém rozhraní a vytvořte tam účet správce. Dokud server není nárokován, mohl by si jej jako první nárokovat kdokoli, kdo se dostane k portu; nárokujte si jej proto neprodleně a používejte pouze v důvěryhodné síti LAN. Vložte knihy do podsložky data složky dat TOS a přidejte knihovnu ukazující na /data ve webovém rozhraní. Data jsou uložena ve složce dat TOS; zálohujte ji se zbytkem dat NAS."
+
+[da-dk]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga er en open source-medieserver til dine tegneserier, manga, magasiner og e-bøger på din TerraMaster NAS: gennemse og læs din samling i webgrænsefladen. Pakket fra det officielle Komga Docker-image (MIT-licens) med indlejret SQLite, så én container er en komplet installation. Der er ingen forudoprettet konto og ingen standardadgangskode: ved første brug skal du gøre krav på serveren i webgrænsefladen og oprette din administratorkonto der. Indtil serveren er gjort krav på, kunne enhver, der kan nå porten, gøre krav på den først; gør derfor krav på den straks og hold den på et betroet LAN. Læg dine bøger i undermappen data i TOS-datamappen og tilføj et bibliotek, der peger på /data, i webgrænsefladen. Data gemmes i TOS-datamappen; sikkerhedskopiér den sammen med resten af dine NAS-data."
+
+[nl-nl]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga is een open-source mediaserver voor je strips, manga, tijdschriften en e-books op je TerraMaster NAS: blader door je collectie en lees deze in de webinterface. Verpakt vanuit de officiële Komga Docker-image (MIT-licentie) met ingebouwde SQLite, zodat één container een volledige installatie is. Er is geen vooraf aangemaakt account en geen standaardwachtwoord: claim de server bij het eerste gebruik in de webinterface en maak daar je beheerdersaccount aan. Tot de server is geclaimd, zou iedereen die de poort kan bereiken hem als eerste kunnen claimen; claim hem daarom snel en houd hem op een vertrouwd LAN. Zet je boeken in de submap data van de TOS-gegevensmap en voeg in de webinterface een bibliotheek toe die naar /data wijst. Gegevens worden opgeslagen in de TOS-gegevensmap; maak er een back-up van met de rest van je NAS-gegevens."
+
+[nb-no]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga er en åpen kildekode-medieserver for tegneseriene, mangaene, magasinene og e-bøkene dine på TerraMaster NAS-en din: bla gjennom og les samlingen din i webgrensesnittet. Pakket fra det offisielle Komga Docker-bildet (MIT-lisens) med innebygd SQLite, slik at én container er en komplett installasjon. Det er ingen forhåndsopprettet konto og intet standardpassord: ved første bruk, gjør krav på serveren i webgrensesnittet og opprett administratorkontoen din der. Inntil serveren er gjort krav på, kunne hvem som helst som kan nå porten gjøre krav på den først; gjør derfor krav på den raskt og hold den på et pålitelig LAN. Legg bøkene dine i undermappen data i TOS-datamappen og legg til et bibliotek som peker på /data i webgrensesnittet. Data lagres i TOS-datamappen; sikkerhetskopier den sammen med resten av NAS-dataene dine."
+
+[sv-se]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga är en öppen källkods-mediaserver för dina serier, manga, tidningar och e-böcker på din TerraMaster NAS: bläddra och läs din samling i webbgränssnittet. Paketerat från den officiella Komga Docker-avbildningen (MIT-licens) med inbäddad SQLite, så en enda container är en komplett installation. Det finns inget förskapat konto och inget standardlösenord: vid första användning, gör anspråk på servern i webbgränssnittet och skapa ditt administratörskonto där. Tills servern har gjorts anspråk på skulle vem som helst som kan nå porten kunna göra anspråk på den först; gör därför anspråk på den omgående och håll den på ett pålitligt LAN. Lägg dina böcker i undermappen data i TOS-datamappen och lägg till ett bibliotek som pekar på /data i webbgränssnittet. Data lagras i TOS-datamappen; säkerhetskopiera den med resten av dina NAS-data."
+
+[el-gr]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Το Komga είναι ένας διακομιστής πολυμέσων ανοιχτού κώδικα για τα κόμικς, manga, περιοδικά και eBooks σας στο TerraMaster NAS σας: περιηγηθείτε και διαβάστε τη συλλογή σας στη διεπαφή ιστού. Συσκευασμένο από την επίσημη εικόνα Docker του Komga (άδεια MIT) με ενσωματωμένο SQLite, ώστε ένα μόνο κοντέινερ να αποτελεί πλήρη εγκατάσταση. Δεν υπάρχει προκατασκευασμένος λογαριασμός και δεν υπάρχει προεπιλεγμένος κωδικός πρόσβασης: κατά την πρώτη χρήση, διεκδικήστε τον διακομιστή στη διεπαφή ιστού και δημιουργήστε εκεί τον λογαριασμό διαχειριστή σας. Μέχρι να διεκδικηθεί ο διακομιστής, οποιοσδήποτε μπορεί να φτάσει στη θύρα θα μπορούσε να τον διεκδικήσει πρώτος· διεκδικήστε τον επομένως αμέσως και κρατήστε τον σε αξιόπιστο LAN. Τοποθετήστε τα βιβλία σας στον υποφάκελο data του φακέλου δεδομένων TOS και προσθέστε μια βιβλιοθήκη που δείχνει στο /data στη διεπαφή ιστού. Τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων TOS· δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα NAS."
+
+[ro-ro]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga este un server media open source pentru benzile desenate, manga, revistele și cărțile electronice de pe NAS-ul dvs. TerraMaster: răsfoiți și citiți colecția în interfața web. Ambalat din imaginea Docker oficială Komga (licență MIT) cu SQLite încorporat, astfel încât un singur container este o instalare completă. Nu există niciun cont precreat și nicio parolă implicită: la prima utilizare, revendicați serverul în interfața web și creați acolo contul de administrator. Până când serverul este revendicat, oricine poate ajunge la port l-ar putea revendica primul; revendicați-l deci prompt și păstrați-l într-o rețea LAN de încredere. Puneți cărțile în subfolderul data al folderului de date TOS și adăugați o bibliotecă care indică spre /data în interfața web. Datele sunt stocate în folderul de date TOS; faceți o copie de rezervă împreună cu restul datelor NAS."
+
+[th-th]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga คือเซิร์ฟเวอร์สื่อโอเพนซอร์สสำหรับคอมิก มังงะ นิตยสาร และอีบุ๊กของคุณบน TerraMaster NAS: เรียกดูและอ่านคอลเลกชันของคุณในเว็บอินเทอร์เฟซ บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ Komga (สัญญาอนุญาต MIT) พร้อม SQLite ในตัว คอนเทนเนอร์เดียวจึงเป็นการติดตั้งที่สมบูรณ์ ไม่มีการสร้างบัญชีไว้ล่วงหน้าและไม่มีรหัสผ่านเริ่มต้น: เมื่อใช้ครั้งแรก ให้อ้างสิทธิ์เซิร์ฟเวอร์ในเว็บอินเทอร์เฟซและสร้างบัญชีผู้ดูแลระบบที่นั่น จนกว่าเซิร์ฟเวอร์จะถูกอ้างสิทธิ์ ใครก็ตามที่เข้าถึงพอร์ตได้อาจอ้างสิทธิ์ก่อน ดังนั้นโปรดอ้างสิทธิ์ทันทีและใช้เฉพาะใน LAN ที่เชื่อถือได้ วางหนังสือของคุณในโฟลเดอร์ย่อย data ของโฟลเดอร์ข้อมูล TOS และเพิ่มไลบรารีที่ชี้ไปยัง /data ในเว็บอินเทอร์เฟซ ข้อมูลถูกเก็บในโฟลเดอร์ข้อมูล TOS โปรดสำรองข้อมูลพร้อมกับข้อมูล NAS อื่น ๆ"
+
+[vi-vn]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga là máy chủ phương tiện mã nguồn mở cho truyện tranh, manga, tạp chí và sách điện tử của bạn trên NAS TerraMaster: duyệt và đọc bộ sưu tập của bạn trong giao diện web. Được đóng gói từ hình ảnh Docker chính thức của Komga (giấy phép MIT) với SQLite tích hợp, vì vậy một container duy nhất là một bản cài đặt hoàn chỉnh. Không có tài khoản nào được tạo sẵn và không có mật khẩu mặc định: khi sử dụng lần đầu, hãy nhận quyền máy chủ trong giao diện web và tạo tài khoản quản trị viên của bạn tại đó. Cho đến khi máy chủ được nhận quyền, bất kỳ ai có thể truy cập cổng đều có thể nhận quyền trước; vì vậy hãy nhận quyền ngay và chỉ giữ nó trên mạng LAN đáng tin cậy. Đặt sách của bạn vào thư mục con data của thư mục dữ liệu TOS và thêm thư viện trỏ tới /data trong giao diện web. Dữ liệu được lưu trong thư mục dữ liệu TOS; hãy sao lưu cùng với phần còn lại của dữ liệu NAS."
+
+[id-id]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga adalah server media sumber terbuka untuk komik, manga, majalah, dan eBook Anda di NAS TerraMaster: jelajahi dan baca koleksi Anda di antarmuka web. Dikemas dari image Docker resmi Komga (lisensi MIT) dengan SQLite tertanam, sehingga satu kontainer adalah instalasi lengkap. Tidak ada akun yang dibuat sebelumnya dan tidak ada kata sandi default: pada penggunaan pertama, klaim server di antarmuka web dan buat akun administrator Anda di sana. Hingga server diklaim, siapa pun yang dapat mencapai port dapat mengklaimnya lebih dulu; jadi segera klaim dan simpan hanya di LAN tepercaya. Letakkan buku Anda di subfolder data pada folder data TOS dan tambahkan pustaka yang menunjuk ke /data di antarmuka web. Data disimpan di folder data TOS; cadangkan bersama data NAS lainnya."
+
+[ar-sa]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga هو خادم وسائط مفتوح المصدر للقصص المصورة والمانغا والمجلات والكتب الإلكترونية على جهاز TerraMaster NAS الخاص بك: تصفح مجموعتك واقرأها في واجهة الويب. تم تجميعه من صورة Docker الرسمية لـ Komga (ترخيص MIT) مع SQLite مدمج، بحيث تكون حاوية واحدة تثبيتًا كاملًا. لا يوجد حساب منشأ مسبقًا ولا كلمة مرور افتراضية: عند الاستخدام الأول، طالب بالخادم في واجهة الويب وأنشئ حساب المسؤول الخاص بك هناك. حتى تتم المطالبة بالخادم، يمكن لأي شخص يستطيع الوصول إلى المنفذ أن يطالب به أولًا؛ لذا طالب به فورًا واحتفظ به على شبكة محلية موثوقة فقط. ضع كتبك في المجلد الفرعي data داخل مجلد بيانات TOS وأضف مكتبة تشير إلى /data في واجهة الويب. تُخزن البيانات في مجلد بيانات TOS؛ انسخه احتياطيًا مع بقية بيانات NAS."
+
+[he-il]
+name = "Komga"
+auth = "__PUBLISHER__"
+descript = "Komga הוא שרת מדיה בקוד פתוח לקומיקס, מנגה, מגזינים וספרים אלקטרוניים ב-NAS TerraMaster שלך: עיין וקרא את האוסף שלך בממשק האינטרנט. ארוז מתמונת Docker הרשמית של Komga (רישיון MIT) עם SQLite מוטמע, כך שמכולה אחת היא התקנה מלאה. אין חשבון שנוצר מראש ואין סיסמת ברירת מחדל: בשימוש הראשון, תבע את השרת בממשק האינטרנט וצור שם את חשבון המנהל שלך. עד שהשרת ייתבע, כל מי שיכול להגיע לפורט עלול לתבוע אותו ראשון; לכן תבע אותו מיד ושמור אותו רק ברשת LAN מהימנה. שים את הספרים שלך בתת-התיקייה data של תיקיית הנתונים של TOS והוסף ספרייה המצביעה על /data בממשק האינטרנט. הנתונים נשמרים בתיקיית הנתונים של TOS; גבה אותה עם שאר נתוני ה-NAS."
